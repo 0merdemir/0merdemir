@@ -42,6 +42,11 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.svg"/>
+  <img src="assets/quote.svg" width="100%" alt="Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do. So throw off the bowlines. Sail away from the safe harbor. Catch the trade winds in your sails. Explore. Dream. Discover. — Mark Twain"/>
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/>
   <img src="assets/footer.svg" width="100%" alt="Status: in the data, still asking better questions. Istanbul, 2026."/>
 </picture>

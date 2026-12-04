@@ -1,0 +1,18 @@
+<svg viewBox="0 0 1000 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quote attributed to Mark Twain">
+  <style>
+    :root { --bone:#E6E6E6;--rule:#3A3A3A;--muted:#9A9A9A;--dim:#707070;--accent:#D0D0D0;--ghost:#2A2A2A; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .rise { opacity: 0; animation: rise .75s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .a1{animation-delay:.12s} .a2{animation-delay:.24s} .a3{animation-delay:.36s} .a4{animation-delay:.48s} .a5{animation-delay:.6s}
+    @media (prefers-reduced-motion: reduce) {
+      .rise { animation: none; opacity: 1; }
+    }
+  </style>
+  <line x1="48" y1="16" x2="952" y2="16" stroke="var(--rule)" stroke-width="1"/>
+  <text class="mono rise a1" x="48" y="52" font-size="16" fill="var(--bone)">Twenty years from now you will be more disappointed</text>
+  <text class="mono rise a2" x="48" y="78" font-size="16" fill="var(--bone)">by the things that you didn't do than by the ones you did do.</text>
+  <text class="mono rise a3" x="48" y="104" font-size="16" fill="var(--bone)">So throw off the bowlines. Sail away from the safe harbor.</text>
+  <text class="mono rise a4" x="48" y="130" font-size="16" fill="var(--bone)">Catch the trade winds in your sails. Explore. Dream. Discover.</text>
+  <text class="mono rise a5" x="48" y="168" font-size="13" letter-spacing="1.6" fill="var(--muted)"> Mark Twain</text>
+</svg>
